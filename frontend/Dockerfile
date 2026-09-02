@@ -8,7 +8,7 @@ COPY . .
 ENV VITE_API_BASE_URL=
 RUN npm run build
 
-FROM nginxinc/nginx-unprivileged:1.30-alpine@sha256:44e36330f74d4f3a1d4e222acca9e23b401fb87811a7597024502bb759c4dd49 AS final
+FROM nginxinc/nginx-unprivileged:1.31-alpine@sha256:d9083fe47768377ef55dedafd67d4da7c2f2bc2bece7554954f29359deb0dce9 AS final
 USER root
 RUN mkdir -p /var/cache/nginx /var/run /tmp && \
     chown -R nginx:nginx /var/cache/nginx /var/run /tmp && \
